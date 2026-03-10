@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Attendly - Profile</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="navbar">
+      <h3>My Profile</h3>
+      <a href="dashboard.html" class="navlink">Dashboard</a>
+    </div>
+
+    <div class="dashboard">
+      <div class="card">
+        <h3>User Information</h3>
+
+        <img id="profilePreview" class="avatarLarge" />
+
+        <input type="file" onchange="uploadImage(event)" />
+
+        <input id="editName" placeholder="Name" />
+        <input id="editEmail" placeholder="Email" />
+
+        <button onclick="updateProfile()">Save Changes</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

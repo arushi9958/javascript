@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Attendly - Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="navbar">
+      <h3>Attendly Dashboard</h3>
+
+      <div style="display: flex; align-items: center; gap: 10px">
+        <img id="navAvatar" class="avatarSmall" />
+        <span id="welcomeUser"></span>
+
+        <button onclick="toggleDarkMode()">🌙</button>
+        <a href="notifications.html" class="navlink">Notifications</a>
+        <a href="leave.html" class="navlink">Leave</a>
+        <a href="profile.html" class="navlink">Profile</a>
+        <button onclick="logout()">Logout</button>
+      </div>
+    </div>
+
+    <div class="dashboard">
+      <div class="card">
+        <h3>Mark Attendance</h3>
+        <button onclick="markAttendance('present')">Present</button>
+        <button onclick="markAttendance('absent')">Absent</button>
+      </div>
+
+      <div class="card">
+        <h3>Attendance Stats</h3>
+        <p>Present Days: <span id="presentCount">0</span></p>
+        <p>Absent Days: <span id="absentCount">0</span></p>
+      </div>
+
+      <div class="card">
+        <h3>Attendance Calendar</h3>
+        <div class="calendar" id="calendar"></div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

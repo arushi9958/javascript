@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Attendly - Login</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h2>Attendly Login</h2>
+
+      <input type="email" placeholder="Email" id="loginEmail" />
+      <input type="password" placeholder="Password" id="loginPassword" />
+
+      <button onclick="login()">Login</button>
+      <p id="loginMsg" class="msg"></p>
+
+      <p style="text-align: center">
+        Don't have an account?
+        <a href="#" onclick="showRegister()">Register</a>
+      </p>
+
+      <div id="registerForm" style="display: none">
+        <h2>Register</h2>
+        <input type="text" placeholder="Full Name" id="name" />
+        <input type="email" placeholder="Email" id="email" />
+        <input type="password" placeholder="Password" id="password" />
+        <button onclick="register()">Register</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
